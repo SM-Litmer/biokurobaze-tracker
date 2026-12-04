@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T01:57:41Z",
+  "last_updated": "2026-12-04T04:05:36Z",
   "briquettes": [
     {
       "title": "Nestro briketai – užsakoma telefonu",
@@ -35,19 +35,12 @@
       "weight": "960 kg",
       "package": "Paletė",
       "url": "https://www.biokurobaze.lt/produktas/pjuvenu-briketai/"
-    },
-    {
-      "title": "Lignino briketai",
-      "price": "290,00 €",
-      "weight": "960 kg",
-      "package": "Paletė",
-      "url": "https://www.biokurobaze.lt/produktas/lignino-briketai/"
     }
   ],
   "pellets": [
     {
       "title": "Medžio pjuvenų granulės",
-      "price": "450,00 €",
+      "price": "430,00 €",
       "weight": "960 kg",
       "package": "Paletė",
       "url": "https://www.biokurobaze.lt/produktas/medzio-pjuvenu-granules/"
